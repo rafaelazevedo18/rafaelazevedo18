@@ -1,16 +1,18 @@
-## Hi there 👋
+<div align="center">
+  
+# Hi there, im Rafael Azevedo 👋
+Im 16 and starting to learn programming from scratch.
 
-<!--
-**rafaelazevedo18/rafaelazevedo18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📚 What im learning right now:
+· Python
+· Programming Logic
+· Git and Github
 
-Here are some ideas to get you started:
+## Certificates:
+. FCE Cambrigde (B2)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects:
+Here on my profile you will fing my exercises and my improvement throgh the time
+
+## 🔗 Links:
+-Github: [@rafaelazevedo18](https://github.com/rafaelazevedo18)
