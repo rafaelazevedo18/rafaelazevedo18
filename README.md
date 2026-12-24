@@ -1,7 +1,7 @@
 <div align="center">
   
 # Hi there, im Rafael Azevedo 👋
-Im 16 and starting to learn programming from scratch.
+Im 16 and starting to learn programming from scratch and i love indie games
 
 ## 📚 What im learning right now:
 · Python
